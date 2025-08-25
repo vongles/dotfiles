@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+# ==============================================================================
+#  ~/.bashrc - A minimal loader for a modular, managed dotfile system.
+# ==============================================================================
+# Exit if not running in an interactive session.
+case "$-" in *i*) ;; *) return;; esac
+
+# Source all common configuration files in order.
+for f in ~/.config/bash/common/*.sh; do
+  [[ -r "$f" ]] && source "$f"
+done
+
+# Source the distribution-specific configuration file.
+# This file is a symlink managed by bombadil's profiles.
+[[ -r ~/.config/bash/distro.sh ]] && source ~/.config/bash/distro.sh
+
+# Unset the loop variable to keep the environment clean.
+unset f

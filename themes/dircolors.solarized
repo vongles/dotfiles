@@ -1,0 +1,128 @@
+# Solarized-dark dircolors theme
+TERM xterm-256color
+# File types
+#
+#STICKY_OTHER_WRITABLE 30;42 # dir with o+w, sticky bit
+#OTHER_WRITABLE 34;42 # dir with o+w
+#STICKY 37;44 # dir with sticky bit
+#DIRECTORY 34 # dir
+#
+# Bold indicates this file has been seen before.
+# Underline indicates this file has not been seen.
+#
+# Regular file
+NORMAL 00
+FILE 00
+# Link types
+LINK 36 # symlink
+MULTIHARDLINK 00 # regular file with more than one link
+# Special file types
+FIFO 33 # pipe
+SOCK 35 # socket
+DOOR 35 # door
+BLK 33 # block device driver
+CHR 33 # character device driver
+ORPHAN 01;31 # symlink to nowhere
+MISSING 01;31 # missing file
+# Executable files
+EXEC 32
+SETUID 37;41 # file with setuid bit set
+SETGID 30;43 # file with setgid bit set
+# Archives and compressed files
+.tar 31
+.tgz 31
+.arj 31
+.taz 31
+.lzh 31
+.lzma 31
+.tlz 31
+.txz 31
+.zip 31
+.z 31
+.Z 31
+.dz 31
+.gz 31
+.lz 31
+.xz 31
+.bz2 31
+.bz 31
+.tbz2 31
+.tz 31
+.deb 31
+.rpm 31
+.jar 31
+.war 31
+.ear 31
+.sar 31
+.rar 31
+.ace 31
+.zoo 31
+.cpio 31
+.7z 31
+.rz 31
+# Image files
+.jpg 35
+.jpeg 35
+.gif 35
+.bmp 35
+.pbm 35
+.pgm 35
+.ppm 35
+.tga 35
+.xbm 35
+.xpm 35
+.tif 35
+.tiff 35
+.png 35
+.svg 35
+.svgz 35
+.mng 35
+.pcx 35
+.mov 35
+.mpg 35
+.mpeg 35
+.m2v 35
+.mkv 35
+.webm 35
+.ogm 35
+.mp4 35
+.m4v 35
+.mp4v 35
+.vob 35
+.qt 35
+.nuv 35
+.wmv 35
+.asf 35
+.rm 35
+.rmvb 35
+.flc 35
+.avi 35
+.fli 35
+.flv 35
+.gl 35
+.dl 35
+.xcf 35
+.xwd 35
+.yuv 35
+.cgm 35
+.emf 35
+.axv 35
+.anx 35
+.ogv 35
+.ogx 35
+# Audio files
+.aac 36
+.au 36
+.flac 36
+.mid 36
+.midi 36
+.mka 36
+.mp3 36
+.mpc 36
+.ogg 36
+.ra 36
+.wav 36
+.axa 36
+.oga 36
+.spx 36
+.xspf 36

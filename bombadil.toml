@@ -1,0 +1,31 @@
+# ~/.dots/bombadil.toml
+
+# The directory where your dotfiles are stored.
+dots_dir = "~/.dots"
+
+[dots]
+
+# --- Bash Configuration ---
+# Link our bashrc loader to the correct location.
+"bash/bashrc.dot" = "~/.bashrc"
+
+# We will also have bombadil manage a central directory for our bash scripts.
+# The `bashrc.dot` will source files from here.
+"bash/common" = "~/.config/bash/common"
+
+# --- Profiles Section ---
+# Here we define the different machine profiles.
+[profiles]
+
+[profiles.arch]
+# For the 'arch' profile, link the arch-specific script to a generic name.
+"bash/profiles/arch.sh" = "~/.config/bash/distro.sh"
+
+[profiles.debian]
+# For the 'debian' profile, link the debian-specific script.
+"bash/profiles/debian.sh" = "~/.config/bash/distro.sh"
+
+[profiles.termux]
+# For the 'termux' profile, link the termux-specific script.
+"bash/profiles/termux.sh" = "~/.config/bash/distro.sh"
+
