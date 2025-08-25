@@ -1,0 +1,16 @@
+# .gitignore for a Bombadil-managed dotfiles repository
+.bash_secrets
+secrets.toml
+*.env
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.bak
+*.tmp
+local.toml
+local.sh
+.bombadil-cache/
+/target/
+/node_modules/
+__pycache__/
